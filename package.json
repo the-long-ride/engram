@@ -117,7 +117,7 @@
     "image-size": "^2.0.3",
     "js-yaml": "^5.4.2",
     "mermaid": "^11.16.1",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "nanoid": "^5.1.5",
     "pdfjs-dist": "^6.2.108",
     "postcss": "^8.4.31",
